@@ -5,4 +5,4 @@ I am using Py3DMol in order to visualize the protein structures. I will include 
 
 In the future, I will also have a separate file with examples, and another file with the inner and outer shell cutoffs ready to use for analysis. 
 
-Please reach out to me at peakesnadirah@gmail.com for any inquiries or questions regarding this computational method.
+Please reach out for any inquiries or questions regarding this computational method.
